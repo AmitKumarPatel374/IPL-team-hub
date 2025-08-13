@@ -1,0 +1,1309 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+html,
+body {
+    font-family: "poppins", sans-serif;
+    line-height: 1.4;
+    font-weight: 300;
+    scroll-behavior: smooth;
+    color: white;
+}
+
+
+nav {
+    background-color: rgb(248, 152, 7);
+
+}
+
+.logo-ipl {
+    padding: 1rem 2rem;
+}
+
+.logo-ipl img {
+    object-fit: cover;
+    width: 150px;
+    height: 60px;
+
+}
+
+#ipl-nav {
+    background-color: #3A225D;
+}
+
+.ipl-home {
+    background-image: url(https://www.oyorooms.com/travel-guide/wp-content/uploads/2023/03/Hosts-of-IPL-2023-1280x720.jpg);
+    height: 100vh;
+    width: 98.9vw;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: grid;
+    place-items: center;
+    background-position: center;
+
+}
+
+.logo img {
+    width: 90px;
+    height: 60px;
+    border-radius: 7px;
+    box-shadow: 1px 1px 1px white;
+
+}
+
+.logo {
+    padding: 1rem 2rem;
+}
+
+.navbar-nav {
+    text-shadow: 0.5px 0.5px black;
+    padding-right: 3rem;
+    gap: 2rem;
+}
+
+#section-1 {
+    text-decoration: none;
+    font-size: 2rem;
+    font-weight: 500;
+    color: rgb(249, 226, 226);
+    border-bottom: 2px solid transparent;
+    transition: 0.1s ease-in-out;
+    opacity: 0.8;
+
+}
+
+
+#section-1:hover {
+    border-bottom: 2px solid wheat;
+    transition: 0.1s ease-in-out;
+}
+
+
+/* home-section */
+
+.csk-home {
+    background-image: url(https://wallpapercave.com/wp/wp5751816.jpg);
+    height: 100vh;
+    width: 98.9vw;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: grid;
+    place-items: center;
+    background-position: 0px 0px, 0px 800px;
+
+}
+
+#home-section h1 {
+    font-size: 6rem;
+    color: white;
+    max-width: 80rem;
+    text-align: center;
+    line-height: 6rem;
+    font-weight: 600;
+    text-shadow: 2px 2px black;
+    opacity: 0.8;
+
+}
+
+#home-section h1 span {
+    color: blue;
+}
+
+.home-button {
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    padding-top: 2rem;
+}
+
+.home-content {
+    margin-top: 180px;
+}
+
+.home-button button {
+    border-radius: 7px;
+    padding: 0.5rem 1rem;
+    background-color: transparent;
+    
+}
+
+.home-button button a {
+    text-decoration: none;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 3rem;
+    font-weight: 500;
+    color: white;
+    text-shadow: 1px 1px black;
+    transition: 0.2s ease-in-out;
+
+}
+
+.home-button button:hover {
+    background-color: white;
+    transition: 0.2s ease-in-out;
+}
+
+.home-button button a:hover {
+    color: silver;
+    transition: 0.2s ease-in-out;
+}
+
+/* team section */
+#team-content img {
+    object-fit: cover;
+    height: 15rem;
+    width: 20rem;
+    border-radius: 1rem;
+}
+
+#team-content {
+    box-shadow: 0px 10px 10px 10px gainsboro;
+    transition: 0.2s ease-in-out;
+    border-radius: 1rem;
+}
+
+
+
+#team-content:hover {
+    transform: scale(1.1);
+    transition: 0.2s ease-in-out;
+}
+
+#main-ipl {
+    background-color: white;
+    box-shadow: 0px 10px 10px 10px gainsboro;
+    border-radius: 10px;
+    display: grid;
+    gap: 2rem;
+    padding-bottom: 5rem;
+    place-items: center;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+.section-ipl {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    margin-top: 2rem;
+    padding: 10rem 2rem;
+
+}
+
+.section-ipl h1 {
+    color: black;
+    font-size: 3rem;
+    font-weight: 500;
+}
+
+.team {
+    margin-top: 3rem;
+}
+
+
+/* playing 11 */
+.section-2 {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    margin-top: 2rem;
+    padding: 10rem 2rem;
+
+}
+
+.section-2 h1 {
+    color: black;
+    font-size: 3rem;
+    font-weight: 500;
+}
+
+#main-div {
+    display: grid;
+    gap: 2rem;
+    place-items: center;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+.cricket {
+    margin-top: 3rem;
+}
+
+#person-content {
+    height: 35rem;
+    width: 300px;
+    display: flex;
+    justify-content: space-between;
+    background-color: white;
+    border-radius: 1rem;
+    box-shadow: 0px 20px 20px 20px gainsboro;
+    transition: 0.2s ease-in-out;
+}
+
+
+
+#person-content:hover {
+    transform: scale(1.04);
+    transition: 0.2s ease-in-out;
+}
+
+.position {
+    max-height: 4rem;
+    max-width: 4rem;
+    background-size: cover;
+    padding: 1rem 0 0 1rem;
+}
+
+.field {
+    max-height: 4rem;
+    max-width: 4rem;
+    padding-right: 1rem;
+}
+
+.field2 {
+    max-height: 4rem;
+    max-width: 4rem;
+    padding: 1rem 0 0 1rem;
+}
+
+.mid-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+
+}
+
+#person-content img {
+    object-fit: cover;
+    height: 20rem;
+    width: 20rem;
+}
+
+#person-content h2 {
+    font-size: 2rem;
+    text-align: center;
+    text-shadow: 1px 1px lightgray;
+    color: black;
+}
+
+#person-content h3 {
+    font-size: 1.5rem;
+    font-weight: 300;
+    padding-bottom: 1rem;
+    color: black;
+    text-shadow: 0.2px 0.2px lightgray;
+}
+
+#person-content a {
+    font-size: 1.2rem;
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+}
+
+#person-content a:hover {
+    border-bottom: 1px solid gray;
+}
+
+/* COACHING STAFF */
+
+
+.field2 {
+    max-height: 4rem;
+    max-width: 4rem;
+    padding: 1rem 1rem 0 0rem;
+}
+
+/* partners section */
+
+#partners-section {
+    background-color: white;
+    box-shadow: 0px 20px 20px 20px gainsboro;
+    margin: 0 2rem 2rem 2rem;
+
+}
+
+.pict {
+    display: flex;
+    flex-direction: column;
+    gap: 6rem;
+}
+
+.partner1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4%;
+}
+
+.partner1 img {
+    width: 12%;
+    object-fit: cover;
+    box-shadow: 2px 2px 2px 2px whitesmoke;
+}
+
+.partner2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2%;
+}
+
+.partner2 img {
+    width: 8%;
+    object-fit: cover;
+    box-shadow: 2px 2px 2px 2px whitesmoke;
+}
+
+.partner3 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 2%;
+}
+
+.partner3 img {
+    width: 7%;
+    object-fit: cover;
+    box-shadow: 2px 2px 2px 2px whitesmoke;
+}
+
+.partner4 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 2%;
+
+}
+
+.partner4 img {
+    width: 8%;
+    object-fit: cover;
+    box-shadow: 2px 2px 2px 2px whitesmoke;
+}
+
+
+
+
+/* main page partners section */
+.section-8 {
+    background-color: #041820;
+    width: 100%;
+    height: 40rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    margin: auto 0;
+    margin-bottom: 1rem;
+    gap: 2rem;
+}
+
+.section-8 h1 {
+    color: white;
+}
+
+.part-sec {
+
+    max-height: 10rem;
+    display: flex;
+    gap: 2vw;
+}
+
+.sub-pic-section1 {
+    display: flex;
+    gap: 2rem;
+
+}
+
+.sub-pic-section2 {
+    display: flex;
+    gap: 2.4rem;
+
+}
+
+.sub-pic-section3 {
+    display: flex;
+    gap: 4rem;
+}
+
+.partner h3 {
+    display: flex;
+    flex-wrap: wrap;
+    text-align: center;
+    justify-content: center;
+    font-size: 1.1vw;
+    color: #fef9c4;
+    font-weight: 500;
+}
+
+.partner {
+    display: grid;
+    height: 19rem;
+    width: 10vw;
+    place-items: center;
+    justify-content: center;
+    border: 2px solid #fef9c4;
+    box-shadow: 1px 1px 1px #fef9c4;
+
+}
+
+.partner10 {
+    width: 40vw;
+}
+
+.tata-pic {
+    width: 8.5vmax;
+    height: 12rem;
+    background-size: cover;
+    margin-top: 1.5rem;
+
+}
+
+.star-pic {
+    width: 8vmax;
+    height: 12rem;
+    background-size: cover;
+
+}
+
+.jio-pic {
+    width: 6vmax;
+    height: 12rem;
+    background-size: cover;
+}
+
+.my11-pic {
+    width: 10vmax;
+    height: 12rem;
+    background-size: cover;
+}
+
+.angel-pic {
+    width: 11vmax;
+    height: 12rem;
+    background-size: cover;
+}
+
+.rupay-pic {
+    width: 8vmax;
+    height: 12rem;
+    background-size: cover;
+}
+
+.wonder-pic {
+    width: 7vmax;
+    height: 12rem;
+    background-size: cover;
+}
+
+.cat-pic {
+    width: 7vmax;
+    height: 12rem;
+    background-size: cover;
+}
+
+/* main page about  */
+#about-section {
+    background-color: #097995;
+    margin-bottom: -4rem;
+}
+
+.aboutus-section {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+#about h2 {
+    font-size: 2rem;
+    color: rgba(255, 255, 255, 0.697);
+    font-weight: 700;
+}
+
+#about ul {
+    list-style: none;
+}
+
+#about ul a {
+    color: rgb(241, 240, 240);
+    font-size: 14px;
+    opacity: 0.7;
+}
+
+#about ul a li {
+    padding: 6px 0;
+}
+
+/* contact detail */
+.contactus-section1 {
+    background-color: rgb(248, 152, 7);
+    display: flex;
+    flex-direction: column;
+    padding: 3rem;
+    gap: 2rem;
+}
+
+#contactus-section h2 {
+    font-size: 3rem;
+}
+
+.footer-sec {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.social-media {
+    display: flex;
+    gap: 1rem;
+}
+
+.copyright {
+    font-size: 1.5rem;
+    letter-spacing: 2px;
+    color: rgba(255, 255, 255, 0.522);
+}
+
+.condition ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem;
+    font-size: 1.5rem;
+}
+
+.condition ul a {
+    color: rgba(255, 255, 255, 0.522);
+}
+
+#official-channel {
+    background-color: white;
+    font-weight: 600;
+    border-radius: 25px;
+    padding: 0 6px;
+    display: grid;
+    place-items: center;
+}
+
+#official-channel h3 {
+    font-size: 1.5rem;
+}
+
+.official1 {
+    color: rgb(248, 152, 7);
+}
+
+/* DC css */
+#dc-nav {
+    background-color: rgb(52, 52, 146);
+}
+
+.dc-home {
+    background-image: url(https://media.crictracker.com/media/featureimage/Delhi-Capitals-new-jersey.jpg);
+    height: 100vh;
+    width: 98.9vw;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: grid;
+    place-items: center;
+    background-position: center;
+
+}
+
+.partner5 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1%;
+
+}
+
+.partner5 img {
+    width: 7%;
+    object-fit: cover;
+    box-shadow: 2px 2px 2px 2px whitesmoke;
+}
+
+.contactus-section2 {
+    background-color: rgb(52, 52, 146);
+    display: flex;
+    flex-direction: column;
+    padding: 3rem;
+    gap: 2rem;
+
+}
+
+.official2 {
+    color: rgb(52, 52, 146);
+}
+
+/* gt css */
+
+#gt-nav {
+    background-color: #152845;
+}
+
+.gt-home {
+    background-image: url(IMAGES/gt-bg1.jpg);
+    height: 100vh;
+    width: 98.9vw;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: grid;
+    place-items: center;
+    background-position: center;
+
+}
+
+.partner6 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2%;
+
+}
+
+.partner6 img {
+    width: 11%;
+
+}
+
+.partner7 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2%;
+
+}
+
+.partner7 img {
+    width: 15%;
+    object-fit: cover;
+
+}
+
+.partner8 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2%;
+
+}
+
+.partner8 img {
+    width: 8%;
+    object-fit: cover;
+    box-shadow: 2px 2px 2px 2px whitesmoke;
+}
+
+.contactus-section3 {
+    background-color: #152845;
+    display: flex;
+    flex-direction: column;
+    padding: 3rem;
+    gap: 2rem;
+}
+
+.contactus-section3 h2 {
+    color: white;
+}
+
+.official3 {
+    color: #152845;
+}
+
+/* kkr section */
+
+#kkr-nav {
+    background-color: #3A225D;
+}
+
+.kkr-home {
+    background-image: url(https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_960,q_50/lsci/db/PICTURES/CMS/381500/381563.jpg);
+    height: 100vh;
+    width: 98.9vw;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: grid;
+    place-items: center;
+    background-position: center;
+
+}
+
+.contactus-section4 {
+    background-color: #3A225D;
+    display: flex;
+    flex-direction: column;
+    padding: 3rem;
+    gap: 2rem;
+}
+
+.contactus-section4 h2 {
+    color: white;
+}
+
+.official4 {
+    color: #3A225D;
+}
+
+/* LSG section */
+
+#lsg-nav {
+    background-color: rgb(10, 10, 64);
+}
+
+.lsg-home {
+    background-image: url(https://crickettimes.com/wp-content/uploads/2024/03/LSG-Players-Salary-details-IPL-2024.webp);
+    height: 100vh;
+    width: 98.9vw;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: grid;
+    place-items: center;
+    background-position: center;
+
+}
+
+.contactus-section5 {
+    background-color: rgb(10, 10, 64);
+    display: flex;
+    flex-direction: column;
+    padding: 3rem;
+    gap: 2rem;
+}
+
+.contactus-section5 h2 {
+    color: white;
+}
+
+.official5 {
+    color: rgb(10, 10, 64);
+}
+
+/* mi section */
+
+#mi-nav {
+    background-color: rgb(22, 4, 105);
+}
+
+.mi-home {
+    background-image: url(https://i.ytimg.com/vi/xPggtBzN_ps/maxresdefault.jpg);
+    height: 100vh;
+    width: 98.9vw;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: grid;
+    place-items: center;
+    background-position: center;
+
+}
+
+.contactus-section6 {
+    background-color: rgb(22, 4, 105);
+    display: flex;
+    flex-direction: column;
+    padding: 3rem;
+    gap: 2rem;
+}
+
+.contactus-section6 h2 {
+    color: white;
+}
+
+.official6 {
+    color: rgb(22, 4, 105);
+}
+
+/* PBKS section */
+
+#pbks-nav {
+    background-color: #fa1d24;
+}
+
+.pbks-home {
+    background-image: url(https://crickettimes.com/wp-content/uploads/2024/03/Punjab-Kings-players-salary-details-for-IPL-2024.webp);
+    height: 100vh;
+    width: 98.9vw;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: grid;
+    place-items: center;
+    background-position: center;
+
+}
+
+.contactus-section7 {
+    background-color: #fa1d24;
+    display: flex;
+    flex-direction: column;
+    padding: 3rem;
+    gap: 2rem;
+}
+
+.contactus-section7 h2 {
+    color: white;
+}
+
+.official7 {
+    color: #fa1d24;
+}
+
+/* rr section */
+#rr-nav {
+    background-color: #e50693;
+}
+
+.rr-home {
+    background-image: url(https://i.ytimg.com/vi/GzIfOeKQbbA/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLB-S1W39X45xlVzDbpBYvYCHqMo_g);
+    height: 100vh;
+    width: 98.9vw;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: grid;
+    place-items: center;
+    background-position: center;
+
+}
+
+.contactus-section8 {
+    background-color: #e50693;
+    display: flex;
+    flex-direction: column;
+    padding: 3rem;
+    gap: 2rem;
+}
+
+.contactus-section8 h2 {
+    color: white;
+}
+
+.official8 {
+    color: #e50693;
+}
+
+/* rcb section */
+#rcb-nav {
+    background-color: #f30f0e;
+}
+
+.rcb-home {
+    background-image: url(https://img.jagranjosh.com/images/2023/April/142023/ipl-rcb-list.webp);
+    height: 100vh;
+    width: 98.9vw;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: grid;
+    place-items: center;
+    background-position: center;
+
+}
+
+.contactus-section9 {
+    background-color: #f30f0e;
+    display: flex;
+    flex-direction: column;
+    padding: 3rem;
+    gap: 2rem;
+}
+
+.contactus-section9 h2 {
+    color: white;
+}
+
+.official9 {
+    color: #f30f0e;
+}
+
+/* rcb section */
+#srh-nav {
+    background-color: #9f2e05;
+}
+
+.srh-home {
+    background-image: url(https://images.thequint.com/thequint%2F2024-05%2F10ac83c7-894e-4d2f-a348-c5b8be2aa902%2Fhero_image_SH.jpg?auto=format%2Ccompress&fmt=webp&width=120&w=1200);
+    height: 100vh;
+    width: 98.9vw;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: grid;
+    place-items: center;
+    background-position: center;
+
+}
+
+.contactus-section10 {
+    background-color: #9f2e05;
+    display: flex;
+    flex-direction: column;
+    padding: 3rem;
+    gap: 2rem;
+}
+
+.contactus-section10 h2 {
+    color: white;
+}
+
+.official10 {
+    color: #9f2e05;
+}
+
+
+
+@media (max-width:600px) {
+    .nav-content ul li a {
+        display: none;
+    }
+
+    .nav-content button {
+        display: grid;
+        place-items: center;
+        width: 70px;
+        height: 50px;
+        border-radius: 7px;
+        border: white;
+        box-shadow: 0.5px 0.5px 0.5px rgb(91, 88, 88);
+    }
+
+    #home-section h1 {
+        font-size: 5rem;
+        color: white;
+        max-width: 80rem;
+        text-align: center;
+        line-height: 5rem;
+        font-weight: 600;
+        text-shadow: 1px 1px black;
+        opacity: 0.9;
+
+    }
+
+    .home-button {
+        display: flex;
+        justify-content: center;
+        gap: 1.5rem;
+        padding-top: 1.5rem;
+    }
+
+    .home-button button {
+        border-radius: 7px;
+        padding: 0.3rem 0.5rem;
+        background-color: transparent;
+        transition: 0.2s ease-in-out;
+    }
+
+    .home-button button a {
+        text-decoration: none;
+        font-size: 2rem;
+        font-weight: 700;
+        color: white;
+        text-shadow: 1px 1px black;
+        transition: 0.2s ease-in-out;
+
+    }
+
+    /* partners section */
+    #wrap {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 3rem;
+    }
+
+    .partner1 {
+        border-bottom: 2px solid black;
+        padding-bottom: 2rem;
+    }
+
+    .partner2 {
+        border-bottom: 2px solid black;
+        padding-bottom: 2rem;
+    }
+
+    .partner3 {
+        border-bottom: 2px solid black;
+        padding-bottom: 2rem;
+    }
+
+    .partner5 {
+        border-bottom: 2px solid black;
+        padding-bottom: 2rem;
+    }
+
+    .partner1 img {
+        width: 70%;
+    }
+
+    .partner2 img {
+        width: 35%;
+    }
+
+    .partner3 img {
+        width: 35%;
+    }
+
+    .partner4 img {
+        width: 35%;
+    }
+
+    .partner5 img {
+        width: 35%;
+    }
+
+    .partner6 img {
+        width: 45%;
+
+    }
+
+    .partner6 {
+        border-bottom: 2px solid black;
+        padding-bottom: 4rem;
+    }
+
+    .partner7 img {
+        width: 85%;
+
+    }
+
+    .partner8 {
+        border-bottom: 2px solid black;
+        padding-bottom: 3rem;
+    }
+
+    .partner8 img {
+        width: 35%;
+
+    }
+
+    .csk-home {
+        width: 100vw;
+    }
+
+    .dc-home {
+        width: 100vw;
+    }
+
+    .gt-home {
+        width: 100vw;
+    }
+
+    .kkr-home {
+        width: 00vw;
+    }
+
+    .lsg-home {
+        width: 100vw;
+    }
+
+    .pbks-home {
+        width: 100vw;
+    }
+
+    .rr-home {
+        width: 100vw;
+    }
+
+    .mi-home {
+        width: 100vw;
+    }
+
+    .rcb-home {
+        width: 100vw;
+    }
+
+    .srh-home {
+        width: 100vw;
+    }
+
+    /* main page partner section */
+    #partner-section {
+        background-color: #104355;
+        width: 100%;
+        height: 67rem;
+
+    }
+
+    .part-sec {
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+    }
+
+    .partner {
+        display: grid;
+        height: 15rem;
+        width: 40vw;
+    }
+
+    .sub-pic-section1 {
+        display: flex;
+        gap: 1rem;
+
+    }
+
+    .sub-pic-section2 {
+        display: flex;
+        gap: 1rem;
+
+    }
+
+    .sub-pic-section3 {
+        display: flex;
+        gap: 3.2rem;
+    }
+
+    .partner h3 {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        font-size: 3vw;
+        color: #fef9c4;
+        font-weight: 500;
+    }
+
+    .partner {
+
+        padding: 1rem 0.5rem 0 0.5rem;
+        border: 1.5px solid #fef9c4;
+        box-shadow: 0.5px 0.5px 0.5px #fef9c4;
+
+    }
+
+    .partner10 {
+        width: 89vw;
+    }
+
+    .ipl-home {
+
+        width: 100vw;
+
+    }
+
+
+    /* footer */
+    .footer-sec {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        justify-content: space-evenly;
+        gap: 2rem;
+    }
+
+    .condition ul {
+        list-style: none;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 1rem;
+        font-size: 1rem;
+    }
+
+    .aboutus-section {
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+    }
+}
+
+
+
+
+@media (min-width: 600px) and (max-width: 1250px) {
+    .nav-content ul li a {
+        font-size: 1.5rem;
+    }
+
+    /* partners section */
+
+
+
+
+    /* main-page partners */
+    #partner-section {
+        background-color: #104355;
+        width: 100%;
+        height: 85rem;
+
+    }
+
+    .part-sec {
+        display: flex;
+        flex-direction: column;
+        gap: 3rem;
+    }
+
+    .partner {
+        display: grid;
+        height: 20rem;
+        width: 40vw;
+    }
+
+    .sub-pic-section1 {
+        display: flex;
+        gap: 2rem;
+
+    }
+
+    .sub-pic-section2 {
+        display: flex;
+        gap: 4rem;
+
+    }
+
+    .sub-pic-section3 {
+        display: flex;
+        gap: 5rem;
+    }
+
+    .partner h3 {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        font-size: 2vw;
+        color: #fef9c4;
+        font-weight: 500;
+    }
+
+    .partner {
+
+        padding: 1rem 0.5rem 0 0.5rem;
+        border: 1.5px solid #fef9c4;
+        box-shadow: 1px 1px 1px #fef9c4;
+
+    }
+
+    .partner10 {
+        width: 95vw;
+    }
+
+    .partner11 {
+        width: 46vw;
+    }
+
+    /* footer */
+    .footer-sec {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        justify-content: space-evenly;
+        gap: 2rem;
+    }
+
+    .condition ul {
+        list-style: none;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 1rem;
+        font-size: 1.5rem;
+    }
+}
